@@ -1,0 +1,17 @@
+{
+ "name": "lgen4_lidar_dm",
+ "group": "P4_LIDGEN",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not closer to real scans than independent pixels",
+ "metric": "Frechet distance to val scans, random-network features (lower is better)",
+ "value": 113.5376,
+ "chance": 55.6778,
+ "first10_loss": 0.3963,
+ "last10_loss": 0.19852,
+ "gpu_h": 0.044,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 12:00",
+ "notes": "LiDAR-DM (Zyrianov et al. 2024): latent diffusion of the scene, then ray casting. Workshop: static scenes, latent of a range autoencoder without map conditioning; no object actors; other real scans 1.052; autoencoder alone 42.244; nearest train scan MSE 0.684 (real val scans 0.688, a much smaller value would mean copies); 16000 steps, 800 samples; peak VRAM 3.9 GiB; seed 777"
+}
